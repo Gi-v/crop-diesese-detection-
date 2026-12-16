@@ -1,0 +1,15 @@
+{
+  "threshold": 0.92,
+  "unsupported_crop_leaves": {
+    "n": 77,
+    "warned_share": 0.8441558441558441
+  },
+  "non_leaf_synthetic": {
+    "n": 9,
+    "warned_share": 0.4444444444444444
+  },
+  "in_scope_field_sample": {
+    "n": 200,
+    "warned_share": 0.62
+  }
+}
