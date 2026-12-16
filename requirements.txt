@@ -1,0 +1,7 @@
+# Full environment (CNN training, Grad-CAM, Streamlit app).
+# TensorFlow needs Python 3.10-3.12. On Google Colab it is already installed.
+-r requirements-data.txt
+tensorflow>=2.15
+streamlit
+markdown        # scripts/build_report_pdf.py
+python-pptx     # scripts/build_slides.py

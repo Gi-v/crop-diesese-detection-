@@ -1,0 +1,6 @@
+[server]
+# matches app/logic.py (uploads over 12 MB are rejected there too)
+maxUploadSize = 12
+
+[browser]
+gatherUsageStats = false

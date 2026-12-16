@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+*.egg-info/
+
+# data and trained models are NOT committed (see README for how to obtain / recreate them)
+data/raw/*
+data/processed/*
+data/field/*
+models/*
+!**/.gitkeep
+# small result files (metrics json / plots) ARE committed so the report can cite them
+
+# the FINAL chosen model is the one exception: ~10-25 MB, needed so the app and the demo work from a clean clone
+!models/best.keras
+
+# original phone photos (large, may contain GPS): only the resized copies in field_own/ are committed
+data/own_photos/*
+
+# local demo images for screenshots (PlantDoc licence unclear: not committed)
+app/static/
+
+# noisy TensorFlow stderr from training runs
+results/experiment_err.txt

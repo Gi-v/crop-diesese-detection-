@@ -1,0 +1,90 @@
+{
+  "source": "PlantDoc (Singh et al., 2020) + our own photos (field_own/)",
+  "own_photos_found": {
+    "Potato___healthy": 22,
+    "Corn___healthy": 22
+  },
+  "per_class": {
+    "Tomato___Early_blight": {
+      "found": 84,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 84
+    },
+    "Tomato___Late_blight": {
+      "found": 110,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 110
+    },
+    "Tomato___Leaf_Mold": {
+      "found": 85,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 85
+    },
+    "Tomato___healthy": {
+      "found": 62,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 62
+    },
+    "Potato___Early_blight": {
+      "found": 114,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 114
+    },
+    "Potato___Late_blight": {
+      "found": 104,
+      "duplicate": 4,
+      "unreadable": 0,
+      "used": 100
+    },
+    "Potato___healthy": {
+      "found": 22,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 22
+    },
+    "Corn___Common_rust": {
+      "found": 112,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 112
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "found": 186,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 186
+    },
+    "Corn___Gray_leaf_spot": {
+      "found": 64,
+      "duplicate": 3,
+      "unreadable": 0,
+      "used": 61
+    },
+    "Corn___healthy": {
+      "found": 22,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 22
+    },
+    "Pepper_bell___Bacterial_spot": {
+      "found": 63,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 63
+    },
+    "Pepper_bell___healthy": {
+      "found": 56,
+      "duplicate": 0,
+      "unreadable": 0,
+      "used": 56
+    }
+  },
+  "total_used": 1077,
+  "classes_without_field_images": [],
+  "unmapped_plantdoc_folders": {}
+}

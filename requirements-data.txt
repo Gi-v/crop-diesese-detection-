@@ -1,0 +1,8 @@
+# Data pipeline + baseline + tests (works on any recent Python, no TensorFlow needed)
+numpy
+opencv-python-headless
+scikit-learn
+pillow
+matplotlib
+joblib
+pytest
