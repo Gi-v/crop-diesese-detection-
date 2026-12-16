@@ -1,0 +1,49 @@
+{
+  "model": "MobileNetV2 fine-tuned (same recipe, seeds 42, 1, 2)",
+  "runs": {
+    "mobile_tuned": {
+      "test_acc": 0.9412844036697248,
+      "test_macro_f1": 0.9424854546910191,
+      "field_acc": 0.27669452181987003,
+      "field_macro_f1": 0.19814201679597387,
+      "field_top3": 0.5831012070566388
+    },
+    "mobile_tuned_seed1": {
+      "test_acc": 0.9431192660550459,
+      "test_macro_f1": 0.9449185982380247,
+      "field_acc": 0.27390900649953576,
+      "field_macro_f1": 0.1996635189965073,
+      "field_top3": 0.5756731662024142
+    },
+    "mobile_tuned_seed2": {
+      "test_acc": 0.9440366972477064,
+      "test_macro_f1": 0.9444064041006837,
+      "field_acc": 0.2692664809656453,
+      "field_macro_f1": 0.2001272811965339,
+      "field_top3": 0.5719591457753017
+    }
+  },
+  "summary": {
+    "test_acc": {
+      "mean": 0.9428134556574924,
+      "std": 0.0014013992950935473
+    },
+    "test_macro_f1": {
+      "mean": 0.9439368190099091,
+      "std": 0.001282742958738059
+    },
+    "field_acc": {
+      "mean": 0.27329000309501705,
+      "std": 0.0037525087133959047
+    },
+    "field_macro_f1": {
+      "mean": 0.19931093899633837,
+      "std": 0.0010385341484140432
+    },
+    "field_top3": {
+      "mean": 0.5769111730114516,
+      "std": 0.005673259913284872
+    }
+  },
+  "note": "seed 42 is the selected models/best.keras; seeds 1 and 2 only measure run-to-run variation (not used for any choice)"
+}

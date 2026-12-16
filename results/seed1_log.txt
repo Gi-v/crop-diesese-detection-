@@ -1,0 +1,41 @@
+Epoch 1/10
+159/159 - 27s - 172ms/step - accuracy: 0.6759 - loss: 0.9849 - val_accuracy: 0.8606 - val_loss: 0.4355
+Epoch 2/10
+159/159 - 6s - 35ms/step - accuracy: 0.8523 - loss: 0.4320 - val_accuracy: 0.8881 - val_loss: 0.3347
+Epoch 3/10
+159/159 - 5s - 32ms/step - accuracy: 0.8765 - loss: 0.3519 - val_accuracy: 0.9046 - val_loss: 0.2814
+Epoch 4/10
+159/159 - 5s - 32ms/step - accuracy: 0.8881 - loss: 0.3071 - val_accuracy: 0.9037 - val_loss: 0.2739
+Epoch 5/10
+159/159 - 5s - 32ms/step - accuracy: 0.9048 - loss: 0.2650 - val_accuracy: 0.9174 - val_loss: 0.2471
+Epoch 6/10
+159/159 - 5s - 32ms/step - accuracy: 0.9097 - loss: 0.2522 - val_accuracy: 0.9257 - val_loss: 0.2336
+Epoch 7/10
+159/159 - 5s - 32ms/step - accuracy: 0.9174 - loss: 0.2297 - val_accuracy: 0.9275 - val_loss: 0.2216
+Epoch 8/10
+159/159 - 5s - 33ms/step - accuracy: 0.9154 - loss: 0.2274 - val_accuracy: 0.9257 - val_loss: 0.2070
+Epoch 9/10
+159/159 - 5s - 31ms/step - accuracy: 0.9259 - loss: 0.2140 - val_accuracy: 0.9294 - val_loss: 0.2225
+Epoch 10/10
+159/159 - 5s - 31ms/step - accuracy: 0.9253 - loss: 0.2065 - val_accuracy: 0.9330 - val_loss: 0.2074
+Epoch 1/10
+159/159 - 16s - 100ms/step - accuracy: 0.9223 - loss: 0.2120 - val_accuracy: 0.9376 - val_loss: 0.1893
+Epoch 2/10
+159/159 - 5s - 33ms/step - accuracy: 0.9345 - loss: 0.1672 - val_accuracy: 0.9349 - val_loss: 0.2041
+Epoch 3/10
+159/159 - 5s - 31ms/step - accuracy: 0.9402 - loss: 0.1621 - val_accuracy: 0.9339 - val_loss: 0.1956
+Epoch 4/10
+159/159 - 6s - 35ms/step - accuracy: 0.9410 - loss: 0.1568 - val_accuracy: 0.9303 - val_loss: 0.1787
+Epoch 5/10
+159/159 - 6s - 35ms/step - accuracy: 0.9428 - loss: 0.1497 - val_accuracy: 0.9404 - val_loss: 0.1773
+Epoch 6/10
+159/159 - 6s - 37ms/step - accuracy: 0.9516 - loss: 0.1331 - val_accuracy: 0.9440 - val_loss: 0.1710
+Epoch 7/10
+159/159 - 5s - 34ms/step - accuracy: 0.9518 - loss: 0.1321 - val_accuracy: 0.9321 - val_loss: 0.1946
+Epoch 8/10
+159/159 - 6s - 38ms/step - accuracy: 0.9532 - loss: 0.1211 - val_accuracy: 0.9468 - val_loss: 0.1498
+Epoch 9/10
+159/159 - 6s - 38ms/step - accuracy: 0.9589 - loss: 0.1111 - val_accuracy: 0.9468 - val_loss: 0.1449
+Epoch 10/10
+159/159 - 5s - 34ms/step - accuracy: 0.9587 - loss: 0.1139 - val_accuracy: 0.9413 - val_loss: 0.1595
+saved /mnt/c/Users/Jjhyg/crop-disease-detection/models/mobile_tuned_seed1.keras

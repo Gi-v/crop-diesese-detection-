@@ -1,0 +1,155 @@
+{
+  "rule": "smallest threshold whose accepted VALIDATION predictions are >= 99% accurate",
+  "chosen_threshold": 0.92,
+  "n": {
+    "validation": 1090,
+    "field": 1077,
+    "out_of_scope": 86
+  },
+  "validation": [
+    {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accuracy_of_accepted": 0.9504587155963303
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9972477064220183,
+      "accuracy_of_accepted": 0.952161913523459
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9908256880733946,
+      "accuracy_of_accepted": 0.9537037037037037
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9706422018348624,
+      "accuracy_of_accepted": 0.9612476370510397
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9412844036697248,
+      "accuracy_of_accepted": 0.9717348927875243
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9018348623853211,
+      "accuracy_of_accepted": 0.9796541200406917
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8431192660550458,
+      "accuracy_of_accepted": 0.9891186071817193
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.7871559633027523,
+      "accuracy_of_accepted": 0.993006993006993
+    },
+    {
+      "threshold": 0.97,
+      "coverage": 0.7348623853211009,
+      "accuracy_of_accepted": 0.9975031210986267
+    },
+    {
+      "threshold": 0.99,
+      "coverage": 0.634862385321101,
+      "accuracy_of_accepted": 1.0
+    }
+  ],
+  "field": [
+    {
+      "threshold": 0.3,
+      "coverage": 0.9990714948932219,
+      "accuracy_of_accepted": 0.27695167286245354
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9805013927576601,
+      "accuracy_of_accepted": 0.2793560606060606
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9155060352831941,
+      "accuracy_of_accepted": 0.2799188640973631
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.8115134633240483,
+      "accuracy_of_accepted": 0.2917620137299771
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.7075208913649025,
+      "accuracy_of_accepted": 0.3005249343832021
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.5812441968430826,
+      "accuracy_of_accepted": 0.31309904153354634
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.4141132776230269,
+      "accuracy_of_accepted": 0.3116591928251121
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.28969359331476324,
+      "accuracy_of_accepted": 0.3269230769230769
+    },
+    {
+      "threshold": 0.97,
+      "coverage": 0.22191272051996286,
+      "accuracy_of_accepted": 0.3472803347280335
+    },
+    {
+      "threshold": 0.99,
+      "coverage": 0.11606313834726091,
+      "accuracy_of_accepted": 0.344
+    }
+  ],
+  "out_of_scope": [
+    {
+      "threshold": 0.3,
+      "warned_share": 0.023255813953488413
+    },
+    {
+      "threshold": 0.4,
+      "warned_share": 0.08139534883720934
+    },
+    {
+      "threshold": 0.5,
+      "warned_share": 0.17441860465116277
+    },
+    {
+      "threshold": 0.6,
+      "warned_share": 0.38372093023255816
+    },
+    {
+      "threshold": 0.7,
+      "warned_share": 0.4883720930232558
+    },
+    {
+      "threshold": 0.8,
+      "warned_share": 0.686046511627907
+    },
+    {
+      "threshold": 0.9,
+      "warned_share": 0.7790697674418605
+    },
+    {
+      "threshold": 0.95,
+      "warned_share": 0.8372093023255813
+    },
+    {
+      "threshold": 0.97,
+      "warned_share": 0.872093023255814
+    },
+    {
+      "threshold": 0.99,
+      "warned_share": 0.9302325581395349
+    }
+  ]
+}
